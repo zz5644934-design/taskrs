@@ -1,0 +1,229 @@
+# Russian. Format: English = translation, \n is a line break.
+Task Manager = Диспетчер задач
+
+# pages
+Processes = Процессы
+Performance = Производительность
+App history = Журнал приложений
+Startup apps = Автозагрузка приложений
+Users = Пользователи
+Details = Сведения
+Services = Службы
+Settings = Параметры
+
+# command bar
+Run new task = Запустить новую задачу
+End task = Завершить задачу
+Efficiency mode = Режим эффективности
+Enable = Включить
+Disable = Отключить
+Properties = Свойства
+Disconnect = Отключить
+bar|Start = Запуск
+bar|Stop = Стоп
+bar|Restart = Перезапуск
+
+# columns
+Name = Имя
+Status = Состояние
+Publisher = Издатель
+PID = ИД процесса
+Process name = Имя процесса
+Command line = Командная строка
+CPU = ЦП
+Memory = Память
+Disk = Диск
+Network = Сеть
+GPU = GPU
+User = Пользователь
+User name = Имя пользователя
+Memory (active private working set) = Память (активный частный набор)
+Architecture = Архитектура
+Description = Описание
+Session ID = ИД сеанса
+CPU time = Время ЦП
+Working set (memory) = Рабочий набор (память)
+Peak working set (memory) = Пиковый рабочий набор (память)
+Commit size = Выделенная память
+Paged pool = Выгружаемый пул
+NP pool = Невыгружаемый пул
+Page faults = Ошибки страницы
+Base priority = Базовый приоритет
+Handles = Дескрипторы
+Threads = Потоки
+I/O reads = Операции чтения (ввод-вывод)
+I/O writes = Операции записи (ввод-вывод)
+I/O other = Прочие операции (ввод-вывод)
+I/O read bytes = Число байт чтения
+I/O write bytes = Число байт записи
+Elevated = С повышенными правами
+Image path name = Путь к образу
+Group = Группа
+Startup impact = Влияние на запуск
+Notifications = Уведомления
+
+# values
+Running = Выполняется
+Suspended = Приостановлено
+Stopped = Остановлено
+Starting = Запускается
+Stopping = Останавливается
+Continuing = Возобновляется
+Pausing = Приостанавливается
+Paused = Приостановлено
+Enabled = Включено
+Disabled = Отключено
+Yes = Да
+No = Нет
+SYSTEM = СИСТЕМА
+Service Host = Узел службы
+Service Host: {0} = Узел службы: {0}
+Service Host ({0}) = Узел службы ({0})
+Not measured = Не измерено
+None = Нет
+impact|High = Высокое
+impact|Medium = Среднее
+impact|Low = Низкое
+
+# priorities
+Realtime = Реального времени
+High = Высокий
+Above normal = Выше среднего
+Normal = Обычный
+Below normal = Ниже среднего
+Low = Низкий
+
+# update speeds
+speed|Very high = Очень высокая
+speed|High = Высокая
+speed|Normal = Обычная
+speed|Low = Низкая
+speed|Paused = Приостановлено
+
+# units
+TB = ТБ
+GB = ГБ
+MB = МБ
+KB/s = КБ/с
+MB/s = МБ/с
+Kbps = кбит/с
+Mbps = Мбит/с
+GHz = ГГц
+MT/s = МТ/с
+ms = мс
+
+# window
+Type a name, publisher, or PID to search = Введите имя, издателя или PID для поиска
+CPU time of running apps and network traffic since Task Manager started. = Время ЦП запущенных приложений и сетевой трафик с запуска диспетчера.
+Last BIOS time:  {0} s = Длительность последнего запуска BIOS:  {0} с
+There are no startup items to display = Нет элементов автозагрузки для отображения
+Collecting data… = Сбор данных…
+{0} seconds = {0} секунд
+
+# performance
+Utilization = Использование
+% Utilization = % использования
+Speed = Скорость
+Up time = Время работы
+Base speed: = Базовая скорость:
+Sockets: = Сокетов:
+Cores: = Ядра:
+Logical processors: = Логических процессоров:
+Virtualization: = Виртуализация:
+L1 cache: = Кэш L1:
+L2 cache: = Кэш L2:
+L3 cache: = Кэш L3:
+Hardware reserved: = Зарезервировано аппаратно:
+Form factor: = Форм-фактор:
+Slots used: = Использовано слотов:
+{0} of {1} = {0} из {1}
+Speed: = Скорость:
+Other = Другой
+Memory usage = Использование памяти
+In use (Compressed) = Используется (сжатая)
+Available = Доступно
+Committed = Выделено
+Cached = Кэшировано
+Non-paged pool = Невыгружаемый пул
+Disk {0} ({1}) = Диск {0} ({1})
+Active time = Активное время
+Disk transfer rate = Скорость обмена данными с диском
+Average response time = Среднее время ответа
+Read speed = Скорость чтения
+Write speed = Скорость записи
+Capacity: = Емкость:
+System disk: = Системный диск:
+Type: = Тип:
+S: {0} R: {1} = О: {0} П: {1}
+Throughput = Пропускная способность
+Send = Отправка
+Receive = Получение
+Adapter name: = Имя адаптера:
+Connection type: = Тип подключения:
+Link speed: = Скорость канала:
+GPU {0} = Графический процессор {0}
+GPU memory = Память графического процессора
+Dedicated GPU memory = Выделенная память
+Shared GPU memory = Общая память
+Driver version: = Версия драйвера:
+Driver date: = Дата разработки:
+
+# settings
+Appearance = Вид
+General = Общие
+Advanced = Дополнительно
+App theme = Тема приложения
+Follows the Windows setting = Как в параметрах Windows
+Light = Светлая
+Dark = Тёмная
+Default start page = Начальная страница по умолчанию
+Select the page to show when Task Manager opens = Укажите, какую страницу отображать при запуске диспетчера задач
+Real time update speed = Скорость обновления в реальном времени
+Select how often resource usage is refreshed = Выберите частоту обновления отчета об использовании системных ресурсов
+Window management = Управление окнами
+Specify how the Task Manager window behaves = Укажите поведение окна диспетчера задач по умолчанию
+Always on top = Поверх других окон
+Hide when minimized = Скрывать свернутое
+Keep in memory after closing (opens instantly) = Держать в памяти после закрытия (мгновенный показ)
+Replace the built-in Task Manager (Ctrl+Shift+Esc, asks for UAC) = Заменить штатный диспетчер задач (Ctrl+Shift+Esc, спросит UAC)
+
+# menus
+Collapse = Свернуть
+Expand = Развернуть
+Open file location = Открыть расположение файла
+Search online = Поиск в Интернете
+Switch to = Переключиться
+Restart = Перезапустить
+Start = Запустить
+Stop = Остановить
+Percents = Проценты
+Values = Значения
+Resource values = Значения ресурсов
+Provide feedback = Предоставить отзыв
+Debug = Отладка
+Create memory dump file = Создать файл дампа памяти
+Go to details = Перейти к подробным
+CPU {0} = ЦП {0}
+details|End task = Снять задачу
+End process tree = Завершить дерево процессов
+Set priority = Задать приоритет
+Set affinity = Задать сходство
+Analyze wait chain = Анализ цепочки ожидания
+UAC virtualization = Виртуализация UAC
+Go to service(s) = Перейти к службам
+Open Services = Открыть службы
+service|Go to details = Подробно
+Manage user accounts = Управление учетными записями
+GPU engine = Ядро GPU
+Power usage = Энергопотребление
+Power usage trend = Тенденция энергопотребления
+More columns = Другие столбцы
+
+# questions and messages
+Do you want to end the system process "{0}"?\n\nEnding this process will cause Windows to become unusable or shut down, and you might lose unsaved data. Are you sure you want to continue? = Вы хотите завершить системный процесс "{0}"?\n\nЗавершение этого процесса приведет к нестабильности работы Windows или завершению работы системы, и вы можете потерять несохраненные данные. Вы действительно хотите продолжить?
+Do you want to end the process tree {0}?\n\nIf open programs or processes are associated with this process tree, they will close and you will lose any unsaved data. If you end a system process, it might result in system instability. Are you sure you want to continue? = Вы хотите завершить дерево процессов {0}?\n\nЕсли с этим деревом процессов связаны открытые программы или процессы, они будут закрыты и вы потеряете несохраненные данные. Завершение системного процесса может привести к нестабильной работе системы. Вы действительно хотите продолжить?
+Do you want to end {0}?\n\nIf an open program is associated with this process, it will close and you will lose any unsaved data. If you end a system process, it might result in system instability. Are you sure you want to continue? = Вы хотите завершить работу {0}?\n\nЕсли с этим процессом связана открытая программа, она будет закрыта и вы потеряете несохраненные данные. Завершение системного процесса может привести к нестабильной работе системы. Вы действительно хотите продолжить?
+Turn on Efficiency mode for "{0}"?\n\nEfficiency mode lowers the process priority and improves power efficiency, but it may make some processes unstable. Continue? = Включить режим эффективности для "{0}"?\n\nРежим эффективности снизит приоритет процесса и повысит энергоэффективность, но может привести к нестабильности некоторых процессов. Продолжить?
+Do you want to change the priority of "{0}"?\n\nChanging the priority of certain processes could cause system instability. = Вы действительно хотите изменить приоритет "{0}"?\n\nИзменение приоритета некоторых процессов может нарушить стабильность работы системы.
+The dump file was created:\n{0} = Файл дампа создан:\n{0}
+The dump file could not be created. Administrator rights may be required. = Не удалось создать файл дампа. Возможно, нужны права администратора.
